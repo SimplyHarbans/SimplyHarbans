@@ -6,7 +6,7 @@ My work spans **Wallenius Wilhelmsen**, **Widerøe / Norwegian**, **Storebrand /
 
 12+ years in engineering · Oslo, Norway · Available for international on-site delivery
 
-[**Portfolio**](https://simplyharbans.github.io/) · [**CV (PDF)**](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf) · [**Release decision**](https://simplyharbans.github.io/decision-study/) · [**React + Angular**](https://simplyharbans.github.io/studio-workspace/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+[**Portfolio**](https://simplyharbans.github.io/) · [**CV (PDF)**](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf) · [**Try Timbre**](https://simplyharbans.github.io/desk/) · [**AI evaluation**](https://simplyharbans.github.io/desk/#ai) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Wallenius Wilhelmsen
 
@@ -71,8 +71,12 @@ My freelance work includes lesson scheduling and personalisation at **Characterd
 
 I play handpan and tongue drums. I built [Timbre](https://github.com/SimplyHarbans/timbre-studio) around a question I’d ask before carrying an instrument across town. **The studio went quiet just after I approved a more expensive room. Am I booked, and will I pay twice?**
 
-[**Run the demo**](https://simplyharbans.github.io/#timbre) · [Download the pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
+[**Run a rehearsal**](https://simplyharbans.github.io/desk/) · [Read the field brief](https://simplyharbans.github.io/desk/#field) · [Download the pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
 
+**The delivery problem.** The calendar confirms Cedar at NOK 540 while the billing register and invoice still agree on NOK 330. A comparison between those two records passes. I check them against the last offer the musician approved, then carry the same booking ID through recovery and sign-off.
+
+- **[Review the AI decision](https://simplyharbans.github.io/desk/#ai).** I compared two local models on 11 English and Norwegian requests. The larger model correctly drafted five of six clear requests. The tuned rules handled all six. I kept rules as the default and made the [Spring Security and Spring AI 2.1 staff workflow](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake) available to run locally.
+- **[Check a completed case](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/case-review).** Download the decision history from the desk. An independent Python check reconstructs the expected price and verifies recovery, correction and closure.
 - **[Follow Cedar from React to Angular](https://simplyharbans.github.io/studio-workspace/).** React 19 owns the booking view. Angular 21 reconciles the invoice. The microfrontends build independently and either can run on its own.
 - **Recover the original booking.** Python and SQLite commit the receipt with the reservation. [Kotlin](https://github.com/SimplyHarbans/submission-outcomes/tree/main/kotlin-review) checks why three confirmation events represent one booking.
 - **[Would you release this change?](https://simplyharbans.github.io/decision-study/)** Two records can agree on the wrong price. [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
