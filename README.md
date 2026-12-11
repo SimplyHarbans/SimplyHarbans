@@ -2,15 +2,17 @@
 
 **I lead enterprise software delivery from the first conversation with a customer to the production release.**
 
-12+ years across shipping, aviation, insurance and banking. Based in Oslo and available for international on-site work.
+My work spans **Wallenius Wilhelmsen**, **Widerøe / Norwegian**, **Storebrand / SPP Technology** and **JPMorgan Chase**.
 
-[**Explore my work**](https://simplyharbans.github.io/) · [**Try Timbre**](https://simplyharbans.github.io/#timbre) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+12+ years in engineering · Oslo, Norway · Available for international on-site delivery
+
+[**Explore my work**](https://simplyharbans.github.io/) · [**Try React + Angular**](https://simplyharbans.github.io/studio-workspace/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Wallenius Wilhelmsen
 
 **Technical Lead · Equipment management · Cognizant Norge**
 
-I own solution design, sprint delivery and production release decisions. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
+At Cognizant Norge since 2021, I lead client delivery and contribute to solution proposals and hiring. In my current engagement I own solution design, sprint delivery and production release decisions. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
 
 **When is equipment actually available?** While defining a forecast with planners, I found a rule that could count equipment too early. I brought the data contract back to business owners before the team built against it.
 
@@ -46,12 +48,14 @@ I also built Python tooling to migrate Maven artifacts in dependency order, with
 - **Product onboarding fell from three months to two weeks.** I made reference-data services reusable and configurable.
 - **Processing 10,000 records fell from eight hours to two.** I parallelised the workload.
 
+## SAS Cargo & TUI UK
+
+I translated customer requirements into Angular and Spring logistics workflows at **SAS Cargo** and built Java services for a shared booking platform at **TUI UK**.
+
+My freelance work includes lesson scheduling and personalisation at **Characterdaily** in the US and inventory, orders and payments at **Vowels Technology & Services** in India.
+
 <details>
-<summary><strong>Earlier products, engineering stack and credentials</strong></summary>
-
-At Cognizant Norge since 2021, I also contribute to solution proposals and hiring. Earlier work included logistics at SAS Cargo and booking services at TUI UK.
-
-I built lesson scheduling, notifications and personalisation for Characterdaily in the US and inventory, orders and payments for Vowels in India.
+<summary><strong>Engineering stack and credentials</strong></summary>
 
 - **Applied AI** · Multi-agent orchestration, MCP, code retrieval, persistent state, evaluation and runtime verification.
 - **Applications** · Java, Kotlin, Spring Boot, Spring Security, Python, TypeScript, JavaScript, Angular, React and Redux.
@@ -67,8 +71,9 @@ I play handpan and tongue drums. I built [Timbre](https://github.com/SimplyHarba
 
 [**Run the demo**](https://simplyharbans.github.io/#timbre) · [Download the pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
 
+- **[Follow Cedar from React to Angular](https://simplyharbans.github.io/studio-workspace/).** React 19 owns the booking view. Angular 21 reconciles the invoice. The microfrontends build independently and either can run on its own.
 - **Recover the original booking.** Python and SQLite commit the receipt with the reservation. [Kotlin](https://github.com/SimplyHarbans/submission-outcomes/tree/main/kotlin-review) checks why three confirmation events represent one booking.
-- **Catch two records that agree on the wrong price.** [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
+- **[Would you release this change?](https://simplyharbans.github.io/decision-study/)** Two records can agree on the wrong price. [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
 - **Review a move.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposal. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separate report. A companion Spring Security exercise enforces two-person approval.
 - **Decide when AI should defer to staff.** [Change the penalty for a missed escalation](https://simplyharbans.github.io/#routing-cost) and compare three approaches on 24 synthetic English and Norwegian messages.
 
