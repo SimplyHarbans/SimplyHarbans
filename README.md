@@ -4,7 +4,7 @@
 
 The part of forward deployed engineering I enjoy most is sitting down with the people who run a process, finding out where it breaks and staying with the problem through release.
 
-[Portfolio and case studies](https://harbans-grewal.jocundkoi8192.chatgpt.site/) · [Try Timbre in your browser](https://harbans-grewal.jocundkoi8192.chatgpt.site/#timbre)
+[Portfolio and case studies](https://simplyharbans.github.io/) · [Try Timbre in your browser](https://simplyharbans.github.io/#timbre)
 
 ## What happens if the confirmation never arrives?
 
@@ -29,4 +29,4 @@ In [**Timbre**](https://github.com/SimplyHarbans/timbre-studio), SQLite commits 
 
 The repositories here are independent examples. I work with Java, Spring Boot, Python, TypeScript, React and Angular across Azure and AWS.
 
-Outside engineering, I play handpan and tongue drums. The short [sound study on my portfolio](https://harbans-grewal.jocundkoi8192.chatgpt.site/#sound) is synthesised in the browser.
+Outside engineering, I play handpan and tongue drums. The short [sound study on my portfolio](https://simplyharbans.github.io/#sound) is synthesised in the browser.
