@@ -6,13 +6,15 @@ My work spans **Wallenius Wilhelmsen**, **Widerøe / Norwegian**, **Storebrand /
 
 12+ years in engineering · Oslo, Norway · Available for international on-site delivery
 
-[**Explore my work**](https://simplyharbans.github.io/) · [**Try React + Angular**](https://simplyharbans.github.io/studio-workspace/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+[**Portfolio**](https://simplyharbans.github.io/) · [**CV (PDF)**](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf) · [**Release decision**](https://simplyharbans.github.io/decision-study/) · [**React + Angular**](https://simplyharbans.github.io/studio-workspace/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Wallenius Wilhelmsen
 
 **Technical Lead · Equipment management · Cognizant Norge**
 
-At Cognizant Norge since 2021, I lead client delivery and contribute to solution proposals and hiring. In my current engagement I own solution design, sprint delivery and production release decisions. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
+I own solution design, sprint delivery and production release decisions for equipment management. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
+
+I’ve worked at Cognizant Norge since 2021, where I also contribute to solution proposals and hiring.
 
 **When is equipment actually available?** While defining a forecast with planners, I found a rule that could count equipment too early. I brought the data contract back to business owners before the team built against it.
 
@@ -74,8 +76,11 @@ I play handpan and tongue drums. I built [Timbre](https://github.com/SimplyHarba
 - **[Follow Cedar from React to Angular](https://simplyharbans.github.io/studio-workspace/).** React 19 owns the booking view. Angular 21 reconciles the invoice. The microfrontends build independently and either can run on its own.
 - **Recover the original booking.** Python and SQLite commit the receipt with the reservation. [Kotlin](https://github.com/SimplyHarbans/submission-outcomes/tree/main/kotlin-review) checks why three confirmation events represent one booking.
 - **[Would you release this change?](https://simplyharbans.github.io/decision-study/)** Two records can agree on the wrong price. [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
+- **[Audit the register with SQL](https://github.com/SimplyHarbans/timbre-studio/blob/main/sql-proof/reconcile.sql).** Join the recorded quote, receipt and invoice. Find an overcharge or a missing row after a retry.
 - **Review a move.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposal. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separate report. A companion Spring Security exercise enforces two-person approval.
 - **Decide when AI should defer to staff.** [Change the penalty for a missed escalation](https://simplyharbans.github.io/#routing-cost) and compare three approaches on 24 synthetic English and Norwegian messages.
+
+[Browse by technology](https://simplyharbans.github.io/#projects) · [Run eight projects together](https://github.com/SimplyHarbans/timbre-studio/blob/main/verify_portfolio.py)
 
 [Room conflicts](https://github.com/SimplyHarbans/room-conflict-checker) · [Stale availability](https://github.com/SimplyHarbans/room-availability-cache) · [Venue geometry](https://github.com/SimplyHarbans/room-outline-validator)
 
