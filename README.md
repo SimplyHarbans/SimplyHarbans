@@ -1,40 +1,75 @@
-# Harbans Singh Grewal
+[![Harbans Singh Grewal · Forward deployed engineering · Technical lead and solutions architect in Oslo](studio.webp)](https://simplyharbans.github.io/)
 
-**Technical lead & solutions architect · Oslo, Norway · Open to customer travel**
+**12+ years in engineering · Enterprise AI & integration · Oslo, Norway · Available for on-site delivery and international travel**
 
-I work with the people who run a process, find out where it breaks and build software their team can operate. My focus is forward deployed engineering, enterprise integration and applied AI.
+I lead software delivery with the people who run the operation. In logistics, that means sitting with planners to decide when a piece of equipment actually becomes available, turning that decision into a data contract, and owning the production release.
 
-[Selected work](https://simplyharbans.github.io/#work) · [Run the studio desk](https://simplyharbans.github.io/#timbre) · [Download the pilot and checks](https://simplyharbans.github.io/Timbre.zip)
+At **Cognizant Norge**, I lead client engagements as a technical lead and solutions architect. I also contribute to proposals, hiring and mentoring.
 
-## Timbre · Did the booking go through?
+[**Explore my portfolio**](https://simplyharbans.github.io/) · [Try Timbre](https://simplyharbans.github.io/#timbre) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
-A group needs a step-free rehearsal room. Another band takes the first offer. The next room costs NOK 210 more. The musician approves the change, but the calendar stops before the confirmation arrives. How can the desk recover without booking or billing twice?
+## Software Delivery Intelligence
 
-[**Timbre**](https://github.com/SimplyHarbans/timbre-studio) is my independent studio engineering project. The Python service processes a fictional bilingual inbox, records each approval and commits the reservation and receipt together in SQLite. A test stops the process after commit, restarts it and retries the original command. The same booking ID comes back.
+I designed and built a **multi-agent system for enterprise software delivery**. It coordinates investigation, implementation and review. Persistent project knowledge, task state and code-graph retrieval let work resume across sessions. Structured tools and MCP connect the agents to source repositories, Azure DevOps, pipelines, databases and browser checks.
 
-- **Try it.** At the [desk](https://simplyharbans.github.io/#timbre), let another band take Birch. Try the original approval, make a new price decision and reload before recovering the receipt. This version saves its own state in your browser.
-- **Check the numbers.** Open **Pilot report** for the recorded Python run. Increase the invoice by one øre. The [TypeScript reconciliation](https://github.com/SimplyHarbans/Angular2-/blob/main/reconcile.ts) flags the mismatch. The [cross-project test](https://github.com/SimplyHarbans/timbre-studio/blob/main/verify_shift.py) also verifies that the [acceptance checks](https://github.com/SimplyHarbans/DataStructures_DesignPatterns_Python3/blob/master/check_pilot.py) and [invoice register](https://github.com/SimplyHarbans/timbre-studio/tree/main/billing) reject it.
-- **Examine the mistakes.** The [offline classifier](https://github.com/SimplyHarbans/timbre-studio/tree/main/routing) matched 29 of 36 synthetic English and Norwegian messages. Four cases needing staff went to booking. The model runs after processing, so its errors cannot trigger a reservation.
+I set the acceptance criteria and decide whether the evidence supports the change. In one scheduling investigation, I directed agents to reproduce a delayed update. A regression test failed on the original code and passed on the fix. I reviewed the database comparison and raised the pull request that was merged.
 
-## Related engineering work
+## Three results at JPMorgan Chase
 
-These are separate studies. Each explores one decision a product team might encounter.
+As a senior full-stack engineer in India, I worked with product owners, end users and production teams on account management and reference data.
 
-| Question | Working example |
+| Outcome | What changed |
 | --- | --- |
-| Can a coordinator move one booking and fill its old slot without an intervening write? | [React change proposal](https://github.com/SimplyHarbans/reactjs-) and [Spring approval](https://github.com/SimplyHarbans/SpringSecurity-) share an offline review format. |
-| Can a late availability response overwrite a newer calendar revision? | [JavaScript cache](https://github.com/SimplyHarbans/DataStructures_DesignPatterns_JS) with expiry and revision checks |
-| Which reservations overlap when one ends as another starts? | [Java interval checks](https://github.com/SimplyHarbans/DataStructures_DesignPatterns_Java) against an exhaustive small-calendar reference |
-| Is an imported rehearsal room boundary valid? | [Java geometry](https://github.com/SimplyHarbans/Kadme) with rotated and reversed outlines |
-| When do repeated successes overstate distinct outcomes? | [React scoreboard](https://github.com/SimplyHarbans/spring-boot-fullstack-react-with-maven) with an explicit unknown state for missing task identifiers |
+| **45 min → 10 min** per deployment | I secured approval from architecture, operations and finance and coordinated the infrastructure migration across six teams. |
+| **3 months → 2 weeks** to onboard a product | I made reference-data services reusable and configurable across products. |
+| **8 hours → 2 hours** for 10,000 records | I parallelised processing. I also extracted collateral workflows from a monolith into microservices. |
 
-## Customer work
+## Decisions I owned
 
-- **Logistics** · I built Software Delivery Intelligence to help investigate defects and evaluate proposed changes. In one case, we traced a stale arrival time to a read that ran before a write finished. I checked the regression test and database comparison before raising the fix.
-- **Aviation** · I led a middleware upgrade from Java 8 to 21 and Spring Boot 2 to 3, including the release pipelines.
-- **Insurance** · I built a relay between IBM MQ and Azure Service Bus and automated its deployment.
-- **Banking** · I coordinated an infrastructure migration across six teams. Deployment time fell from 45 minutes to 10.
+### Wallenius Wilhelmsen · Technical Lead
 
-The repositories here are independent examples. I work with Java, Spring Boot, Python, TypeScript, React and Angular across Azure and AWS.
+I own solution design, sprint delivery and production release decisions for equipment management, with Product Owner and Scrum Master responsibilities. I work with planners, engineers and QA across bookings, maintenance, forecasts and voyage schedules.
 
-Outside engineering, I play handpan and tongue drums. The short [sound study on my portfolio](https://simplyharbans.github.io/#sound) is synthesised in the browser.
+During forecast design I caught a rule that could count equipment too early and took the decision back to business owners before implementation. On a release where a schema change made rollback unsafe, I chose forward-only recovery.
+
+**Java 17 · Spring Boot 3 · Angular 17 · Azure Container Apps · Azure SQL · Key Vault · Azure DevOps**
+
+### Widerøe / Norwegian · Lead Java Architect
+
+I led the modernisation of airline booking, profile, payment and middleware platforms. We moved from Java 8 to 21, Spring Boot 2 to 3 and Jakarta EE. I led the move to Aurora Serverless, introduced Terraform and delivered the SAP CDC identity migration with the Norwegian group team.
+
+I designed reusable application and database release pipelines, connected tests to traces, mentored engineers, QA and DevOps colleagues, and built a **Kotlin** tool at Widerøe.
+
+**Java · Kotlin · AWS IAM · Aurora Serverless · Terraform · Jenkins · CodeDeploy · Flyway · SonarQube · Elastic 8 · OpenTelemetry**
+
+### Storebrand / SPP Technology · Backend Java Lead
+
+I led a migration from IBM Integration Bus and MQ to Azure Data Factory through production testing. I built the Java relay from IBM MQ to Azure Service Bus, automated certificate management with Key Vault and wrote Python tooling that migrated Maven artifacts in dependency order with parallel uploads and retries.
+
+**Java · Python · Azure Data Factory · Service Bus · Key Vault · GitHub Actions**
+
+<details>
+<summary><strong>Full-stack products, earlier clients and wider stack</strong></summary>
+
+- **Characterdaily, USA** – Lesson scheduling, notifications and personalisation for educators. React, Redux, Spring Boot, MongoDB, Redis and AWS EKS.
+- **Vowels, India** – Inventory, orders and payments. React, Spring Boot, PostgreSQL, AWS Elastic Beanstalk and PayPal.
+- **SAS Cargo and TUI UK** – Angular and Spring logistics workflows and Java services for holiday bookings.
+- **Across projects** – TypeScript, JavaScript, SQL, Kafka, messaging, enterprise APIs, Docker, Kubernetes and CI/CD.
+- **Credentials** – OpenAI ChatGPT Solutions Practitioner, October 2026 to October 2027. B.E. in Computer Science and Engineering, 2013.
+
+</details>
+
+## Timbre · A rehearsal studio under pressure
+
+I play handpan and tongue drums. I built [**Timbre**](https://github.com/SimplyHarbans/timbre-studio) around a question a musician cares about. If the studio goes quiet just after I approve a more expensive room, do I have a booking, and will I pay twice?
+
+[**Try it at the desk**](https://simplyharbans.github.io/#timbre) · [Download the pilot and checks](https://simplyharbans.github.io/Timbre.zip) · [Play a D Kurd handpan](https://simplyharbans.github.io/#sound)
+
+- **Recover a booking.** The Python and SQLite service persists the booking and receipt together. Retry after an interrupted confirmation and compare the IDs.
+- **Check the bill.** [TypeScript reconciliation](https://github.com/SimplyHarbans/timbre-invoice-review) compares the booking and invoice. [Python acceptance checks](https://github.com/SimplyHarbans/timbre-acceptance) catch cases where both agree on the wrong price.
+- **Review a change.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposed move. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separately supplied report. A companion Spring Security example enforces two-person approval.
+- **Evaluate the model.** The [bilingual routing experiment](https://github.com/SimplyHarbans/timbre-studio/tree/main/routing) makes missed escalations and extra staff work visible. Suggestions cannot commit a booking.
+
+[Room conflicts](https://github.com/SimplyHarbans/room-conflict-checker) · [Stale availability](https://github.com/SimplyHarbans/room-availability-cache) · [Venue geometry](https://github.com/SimplyHarbans/room-outline-validator) · [Distinct outcomes](https://github.com/SimplyHarbans/submission-outcomes)
+
+Timbre uses fictional data. The public projects are independent of my client work.
