@@ -1,75 +1,77 @@
-[![Harbans Singh Grewal · Forward deployed engineering · Technical lead and solutions architect in Oslo](studio.webp)](https://simplyharbans.github.io/)
+[![Harbans Singh Grewal · Forward deployed engineering · Technical Lead and Solutions Architect · Oslo](studio.webp)](https://simplyharbans.github.io/)
 
-**12+ years in engineering · Enterprise AI & integration · Oslo, Norway · Available for on-site delivery and international travel**
+**I lead enterprise software delivery from the first conversation with a customer to the production release.**
 
-I lead software delivery with the people who run the operation. In logistics, that means sitting with planners to decide when a piece of equipment actually becomes available, turning that decision into a data contract, and owning the production release.
+12+ years across shipping, aviation, insurance and banking. Based in Oslo and available for international on-site work.
 
-At **Cognizant Norge**, I lead client engagements as a technical lead and solutions architect. I also contribute to proposals, hiring and mentoring.
+[**Explore my work**](https://simplyharbans.github.io/) · [**Try Timbre**](https://simplyharbans.github.io/#timbre) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
-[**Explore my portfolio**](https://simplyharbans.github.io/) · [Try Timbre](https://simplyharbans.github.io/#timbre) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+## Wallenius Wilhelmsen
 
-## Software Delivery Intelligence
+**Technical Lead · Equipment management · Cognizant Norge**
 
-I designed and built a **multi-agent system for enterprise software delivery**. It coordinates investigation, implementation and review. Persistent project knowledge, task state and code-graph retrieval let work resume across sessions. Structured tools and MCP connect the agents to source repositories, Azure DevOps, pipelines, databases and browser checks.
+I own solution design, sprint delivery and production release decisions. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
 
-I set the acceptance criteria and decide whether the evidence supports the change. In one scheduling investigation, I directed agents to reproduce a delayed update. A regression test failed on the original code and passed on the fix. I reviewed the database comparison and raised the pull request that was merged.
+**When is equipment actually available?** While defining a forecast with planners, I found a rule that could count equipment too early. I brought the data contract back to business owners before the team built against it.
 
-## Three results at JPMorgan Chase
+**What if rollback is unsafe?** A schema change meant the previous application version was no longer a safe fallback. I chose forward-only recovery. I also established CI/CD standards for validation, review, promotion and release verification.
 
-As a senior full-stack engineer in India, I worked with product owners, end users and production teams on account management and reference data.
+### Software Delivery Intelligence
 
-| Outcome | What changed |
-| --- | --- |
-| **45 min → 10 min** per deployment | I secured approval from architecture, operations and finance and coordinated the infrastructure migration across six teams. |
-| **3 months → 2 weeks** to onboard a product | I made reference-data services reusable and configurable across products. |
-| **8 hours → 2 hours** for 10,000 records | I parallelised processing. I also extracted collateral workflows from a monolith into microservices. |
+I designed and built a **multi-agent system for enterprise delivery**. It coordinates investigation, implementation and review. Project knowledge and task state persist across sessions. A code graph connects related services. MCP connects the agents to repositories, Azure DevOps, pipelines, databases and the browser.
 
-## Decisions I owned
+I set the acceptance criteria and own the release decision. For a delayed schedule update, I directed the investigation, checked a regression test that failed before the fix and passed afterwards, and reviewed the database comparison. The team merged my pull request.
 
-### Wallenius Wilhelmsen · Technical Lead
+## Widerøe / Norwegian
 
-I own solution design, sprint delivery and production release decisions for equipment management, with Product Owner and Scrum Master responsibilities. I work with planners, engineers and QA across bookings, maintenance, forecasts and voyage schedules.
+**Lead Java Architect · Airline platforms**
 
-During forecast design I caught a rule that could count equipment too early and took the decision back to business owners before implementation. On a release where a schema change made rollback unsafe, I chose forward-only recovery.
+I led the modernisation of booking, profile, payment and middleware platforms, including Java 8 to 21, Spring Boot 2 to 3 and Jakarta EE.
 
-**Java 17 · Spring Boot 3 · Angular 17 · Azure Container Apps · Azure SQL · Key Vault · Azure DevOps**
+I led the move to Aurora Serverless, introduced Terraform and delivered the SAP CDC identity migration with the Norwegian group team. I designed reusable release pipelines, connected tests to traces with OpenTelemetry, mentored engineers and built a **Kotlin tool at Widerøe**.
 
-### Widerøe / Norwegian · Lead Java Architect
+## Storebrand / SPP Technology
 
-I led the modernisation of airline booking, profile, payment and middleware platforms. We moved from Java 8 to 21, Spring Boot 2 to 3 and Jakarta EE. I led the move to Aurora Serverless, introduced Terraform and delivered the SAP CDC identity migration with the Norwegian group team.
+**Backend Java Lead · Azure integration**
 
-I designed reusable application and database release pipelines, connected tests to traces, mentored engineers, QA and DevOps colleagues, and built a **Kotlin** tool at Widerøe.
+I led an integration migration from IBM Integration Bus and MQ to Azure Data Factory through production testing. I built the Java relay from IBM MQ to Azure Service Bus and automated certificate management with Key Vault.
 
-**Java · Kotlin · AWS IAM · Aurora Serverless · Terraform · Jenkins · CodeDeploy · Flyway · SonarQube · Elastic 8 · OpenTelemetry**
+I also built Python tooling to migrate Maven artifacts in dependency order, with parallel uploads and retries, and created reusable GitHub Actions workflows.
 
-### Storebrand / SPP Technology · Backend Java Lead
+## JPMorgan Chase
 
-I led a migration from IBM Integration Bus and MQ to Azure Data Factory through production testing. I built the Java relay from IBM MQ to Azure Service Bus, automated certificate management with Key Vault and wrote Python tooling that migrated Maven artifacts in dependency order with parallel uploads and retries.
+**Senior Full-Stack Engineer · Account management and reference data · India**
 
-**Java · Python · Azure Data Factory · Service Bus · Key Vault · GitHub Actions**
+- **Deployments fell from 45 to 10 minutes.** I secured architecture, operations and finance approval and coordinated six teams.
+- **Product onboarding fell from three months to two weeks.** I made reference-data services reusable and configurable.
+- **Processing 10,000 records fell from eight hours to two.** I parallelised the workload.
 
 <details>
-<summary><strong>Full-stack products, earlier clients and wider stack</strong></summary>
+<summary><strong>Earlier products, engineering stack and credentials</strong></summary>
 
-- **Characterdaily, USA** – Lesson scheduling, notifications and personalisation for educators. React, Redux, Spring Boot, MongoDB, Redis and AWS EKS.
-- **Vowels, India** – Inventory, orders and payments. React, Spring Boot, PostgreSQL, AWS Elastic Beanstalk and PayPal.
-- **SAS Cargo and TUI UK** – Angular and Spring logistics workflows and Java services for holiday bookings.
-- **Across projects** – TypeScript, JavaScript, SQL, Kafka, messaging, enterprise APIs, Docker, Kubernetes and CI/CD.
-- **Credentials** – OpenAI ChatGPT Solutions Practitioner, October 2026 to October 2027. B.E. in Computer Science and Engineering, 2013.
+At Cognizant Norge since 2021, I also contribute to solution proposals and hiring. Earlier work included logistics at SAS Cargo and booking services at TUI UK.
+
+I built lesson scheduling, notifications and personalisation for Characterdaily in the US and inventory, orders and payments for Vowels in India.
+
+- **Applied AI** · Multi-agent orchestration, MCP, code retrieval, persistent state, evaluation and runtime verification.
+- **Applications** · Java, Kotlin, Spring Boot, Spring Security, Python, TypeScript, JavaScript, Angular, React and Redux.
+- **Data and integration** · SQL, PostgreSQL, MongoDB, Redis, Kafka, IBM MQ, Azure Service Bus and enterprise APIs.
+- **Cloud and delivery** · Azure Container Apps, Azure SQL, Key Vault, Azure DevOps, AWS IAM, Aurora, EKS, Elastic Beanstalk, Docker, Kubernetes, Terraform, Jenkins, CodeDeploy, Flyway, SonarQube, GitHub Actions, Elastic 8 and OpenTelemetry.
+- **Education** · B.E. in Computer Science and Engineering, 2013. OpenAI ChatGPT Solutions Practitioner, October 2026 to October 2027.
 
 </details>
 
-## Timbre · A rehearsal studio under pressure
+## Timbre · An independent studio project
 
-I play handpan and tongue drums. I built [**Timbre**](https://github.com/SimplyHarbans/timbre-studio) around a question a musician cares about. If the studio goes quiet just after I approve a more expensive room, do I have a booking, and will I pay twice?
+I play handpan and tongue drums. I built [Timbre](https://github.com/SimplyHarbans/timbre-studio) around a question I’d ask before carrying an instrument across town. **The studio went quiet just after I approved a more expensive room. Am I booked, and will I pay twice?**
 
-[**Try it at the desk**](https://simplyharbans.github.io/#timbre) · [Download the pilot and checks](https://simplyharbans.github.io/Timbre.zip) · [Play a D Kurd handpan](https://simplyharbans.github.io/#sound)
+[**Run the demo**](https://simplyharbans.github.io/#timbre) · [Download the pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
 
-- **Recover a booking.** The Python and SQLite service persists the booking and receipt together. Retry after an interrupted confirmation and compare the IDs.
-- **Check the bill.** [TypeScript reconciliation](https://github.com/SimplyHarbans/timbre-invoice-review) compares the booking and invoice. [Python acceptance checks](https://github.com/SimplyHarbans/timbre-acceptance) catch cases where both agree on the wrong price.
-- **Review a change.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposed move. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separately supplied report. A companion Spring Security example enforces two-person approval.
-- **Evaluate the model.** The [bilingual routing experiment](https://github.com/SimplyHarbans/timbre-studio/tree/main/routing) makes missed escalations and extra staff work visible. Suggestions cannot commit a booking.
+- **Recover the original booking.** Python and SQLite commit the receipt with the reservation. [Kotlin](https://github.com/SimplyHarbans/submission-outcomes/tree/main/kotlin-review) checks why three confirmation events represent one booking.
+- **Catch two records that agree on the wrong price.** [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
+- **Review a move.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposal. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separate report. A companion Spring Security exercise enforces two-person approval.
+- **Decide when AI should defer to staff.** [Change the penalty for a missed escalation](https://simplyharbans.github.io/#routing-cost) and compare three approaches on 24 synthetic English and Norwegian messages.
 
-[Room conflicts](https://github.com/SimplyHarbans/room-conflict-checker) · [Stale availability](https://github.com/SimplyHarbans/room-availability-cache) · [Venue geometry](https://github.com/SimplyHarbans/room-outline-validator) · [Distinct outcomes](https://github.com/SimplyHarbans/submission-outcomes)
+[Room conflicts](https://github.com/SimplyHarbans/room-conflict-checker) · [Stale availability](https://github.com/SimplyHarbans/room-availability-cache) · [Venue geometry](https://github.com/SimplyHarbans/room-outline-validator)
 
-Timbre uses fictional data. The public projects are independent of my client work.
+Timbre is a public demonstration with fictional records. It makes no real bookings or payments.
