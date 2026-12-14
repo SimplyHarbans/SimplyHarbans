@@ -4,7 +4,7 @@
 
 Technical Lead and Solutions Architect · Oslo, Norway · 12+ years in engineering · Open to international travel
 
-[AI engineering](https://simplyharbans.github.io/ai-engineering/) · [Try Port call](https://simplyharbans.github.io/port-call/) · [AI experiments](https://simplyharbans.github.io/lab/) · [Field guide](https://simplyharbans.github.io/field-guide/) · [Full CV](https://simplyharbans.github.io/cv/) · [CV PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-port)
+[AI engineering](https://simplyharbans.github.io/ai-engineering/) · [Try Port call](https://simplyharbans.github.io/port-call/) · [AI experiments](https://simplyharbans.github.io/lab/) · [Field guide](https://simplyharbans.github.io/field-guide/) · [Full CV](https://simplyharbans.github.io/cv/) · [CV PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-r7)
 
 At JPMorgan Chase I coordinated a six-team upgrade that cut deployment time from **45 to 10 minutes**. Today I work directly with planners to turn business rules into production software.
 
