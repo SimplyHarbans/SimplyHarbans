@@ -12,7 +12,13 @@ Technical Lead and Solutions Architect · Oslo, Norway · 12+ years in engineeri
 
 I lead solution design, sprint delivery and production release decisions, and take on Product Owner and Scrum Master responsibilities. I work with planners, business owners, engineers and QA to define data contracts and acceptance criteria. I took a forecasting rule that could count equipment too early back to business owners before implementation. When a schema change made rollback unsafe, I chose forward-only recovery.
 
-I architected, built and use **Software Delivery Intelligence**, a multi-agent system for investigating, implementing and reviewing enterprise changes. I set the scope and acceptance criteria and retain the release decision. For stale voyage schedules, I directed the investigation that isolated ORM flush ordering before a SQL merge. I reviewed the failing-before and passing-after regression test and the database comparison, then raised the PR the team merged.
+#### Software Delivery Intelligence
+
+Enterprise delivery needs continuity across sessions, trustworthy project context, clear authority to act and evidence that a change is ready. I architected and built **Software Delivery Intelligence**, the AI orchestration system I use for Wallenius Wilhelmsen EMS delivery.
+
+I separated persistent project knowledge from task state and designed scoped coordinator, builder and independent reviewer roles with typed handoffs. Code-graph retrieval brings relevant dependencies into context. MCP connects repositories, Azure DevOps, pipelines, SQL and browser checks, with policies controlling tool execution.
+
+I designed staged replay and integrity checks so a human release decision applies to the exact candidate reviewed. Read-back from the receiving system checks what actually ran. [See the voyage-schedule investigation for one applied example](https://simplyharbans.github.io/ai-engineering/#delivery-case).
 
 ### Widerøe / Norwegian · Lead Java Architect
 
