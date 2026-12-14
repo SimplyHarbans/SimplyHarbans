@@ -2,19 +2,24 @@
 
 **Technical Lead & Solutions Architect · Oslo, Norway · Forward deployed engineering**
 
-I work with planners at Wallenius Wilhelmsen and build the software they use to manage equipment. I built **Software Delivery Intelligence** to take a reported defect through investigation, implementation and independent review. [Follow an arrival time that was one update behind](https://simplyharbans.github.io/ai-engineering/#delivery-case).
+I bring 12+ years of enterprise engineering to the delivery of the Equipment Management System at **Wallenius Wilhelmsen**. As Technical Lead and Solutions Architect, I work directly with planners, lead Java, Angular and Azure engineering, and own hotfix and recovery decisions.
 
-[Portfolio](https://simplyharbans.github.io/) · [Enterprise AI](https://simplyharbans.github.io/ai-engineering/) · [Engineering blog](https://simplyharbans.github.io/blog/) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-r8)
+I architected and built **[Software Delivery Intelligence](https://simplyharbans.github.io/ai-engineering/)**, an end-to-end multi-agent system for this work. It connects requirements and engineering context to implementation, independent review, human release decisions and runtime verification.
 
-## Two systems to try
+[Follow a change across six stages](https://simplyharbans.github.io/ai-engineering/#lifecycle) · [Challenge a release decision](https://simplyharbans.github.io/ai-engineering/#release-check) · [Inspect a merged Java fix](https://simplyharbans.github.io/ai-engineering/#delivery-case)
+
+[Portfolio](https://simplyharbans.github.io/) · [Enterprise AI](https://simplyharbans.github.io/ai-engineering/) · [Engineering blog](https://simplyharbans.github.io/blog/) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-057eb18e)
+
+## Run the engineering examples
 
 | Start here | What to challenge | Follow the implementation |
 | --- | --- | --- |
+| [Authenticated Spring AI console](https://simplyharbans.github.io/studio-ai/) | Inspect 16 recorded traces or launch a private instance to compare a booking and a cancellation with a live model. | [Java orchestrator](https://github.com/SimplyHarbans/studio-schedule-approvals/blob/main/intake/src/main/java/studio/timbre/DraftService.java) · [Evaluation gate](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake/checks/live) |
 | [Timbre Studio](https://simplyharbans.github.io/workspace/#/demo) | Compare English and Norwegian drafts, lose a booking reply and reconcile the bill against the agreement. | [Spring service](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake) · [React and Angular](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/studio-workspace/source) · [Python acceptance](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/workspace-review) |
 | [Port Call](https://simplyharbans.github.io/port-call/) | Allocate six shipments, change the objective, then withdraw a loading permit. | [Optimiser](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/port-call/dispatch.mjs) · [Exhaustive comparison](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/dispatch.test.mjs) |
 | [AI experiments](https://simplyharbans.github.io/lab/) | Try a stale cache hit, a misleading memo and a position-sensitive judge. | [Evaluation logic](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/lab/model.mjs) · [Release review](https://simplyharbans.github.io/lab/#release) |
 
-Both demos use synthetic data in your browser. Studio replays recorded model outputs. The authenticated Java application runs separately.
+Studio and Port Call use synthetic data in the browser. The private Java 21 service runs Spring Security, Spring AI and Ollama on CPU. A separate reviewer reads the enquiry without seeing the first proposal. Staff retain approval authority.
 
 ## How I verify a change
 
