@@ -6,13 +6,13 @@ My work spans **Wallenius Wilhelmsen**, **Widerøe / Norwegian**, **Storebrand /
 
 12+ years in engineering · Oslo, Norway · Available for international on-site delivery
 
-[**Portfolio**](https://simplyharbans.github.io/) · [**CV (PDF)**](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf) · [**Try Timbre**](https://simplyharbans.github.io/desk/) · [**AI evaluation**](https://simplyharbans.github.io/desk/#ai) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+[**Portfolio**](https://simplyharbans.github.io/) · [**Full CV**](https://simplyharbans.github.io/cv/) · [**CV (PDF)**](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf) · [**Try Timbre**](https://simplyharbans.github.io/workspace/) · [**AI evaluation**](https://simplyharbans.github.io/desk/#ai) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Wallenius Wilhelmsen
 
 **Technical Lead · Equipment management · Cognizant Norge**
 
-I own solution design, sprint delivery and production release decisions for equipment management. I work directly with planners, product owners, engineers and QA, taking on Product Owner and Scrum Master responsibilities.
+I lead customer discovery, solution architecture, product and sprint delivery, and production release decisions for equipment management. I work directly with planners, business owners, engineers and QA: shaping requirements and acceptance criteria, defining data contracts, analysing security and integration risks, and taking the work through implementation and release. I also perform Product Owner and Scrum Master responsibilities.
 
 I’ve worked at Cognizant Norge since 2021, where I also contribute to solution proposals and hiring.
 
@@ -24,7 +24,9 @@ I’ve worked at Cognizant Norge since 2021, where I also contribute to solution
 
 I designed and built a **multi-agent system for enterprise delivery**. It coordinates investigation, implementation and review. Project knowledge and task state persist across sessions. A code graph connects related services. MCP connects the agents to repositories, Azure DevOps, pipelines, databases and the browser.
 
-I set the acceptance criteria and own the release decision. For a delayed schedule update, I directed the investigation, checked a regression test that failed before the fix and passed afterwards, and reviewed the database comparison. The team merged my pull request.
+I define scoped delegation, coordinator/builder/reviewer responsibilities, checkpoints and staged patch verification. I set the acceptance criteria and own the release decision. For stale voyage-schedule data, I directed an investigation that isolated ORM flush ordering before a SQL merge, checked the failing-before/passing-after regression test and reviewed the database comparison. The team merged my pull request.
+
+[Explore the complete engagement and SDI architecture](https://simplyharbans.github.io/work/wallenius-wilhelmsen/).
 
 ## Widerøe / Norwegian
 
@@ -50,11 +52,17 @@ I also built Python tooling to migrate Maven artifacts in dependency order, with
 - **Product onboarding fell from three months to two weeks.** I made reference-data services reusable and configurable.
 - **Processing 10,000 records fell from eight hours to two.** I parallelised the workload.
 
+I also extracted collateral workflows from a monolith into microservices, shaped requirements with end users and product owners, mentored engineers and supported production releases and severity-one fixes.
+
+[Read the architecture behind the outcomes](https://simplyharbans.github.io/work/jpmorgan-chase/).
+
 ## SAS Cargo & TUI UK
 
 I translated customer requirements into Angular and Spring logistics workflows at **SAS Cargo** and built Java services for a shared booking platform at **TUI UK**.
 
-My freelance work includes lesson scheduling and personalisation at **Characterdaily** in the US and inventory, orders and payments at **Vowels Technology & Services** in India.
+My freelance work includes educator and administrator workflows for lesson scheduling and personalisation at **Characterdaily** in the US, using React/Redux, Spring Boot, Spring Security, MongoDB, Redis and AWS EKS. At **Vowels Technology & Services** in India, I delivered inventory, order, customer and payment management with React, Spring Boot, PostgreSQL, AWS Elastic Beanstalk and PayPal.
+
+[Explore the products and earlier work](https://simplyharbans.github.io/work/products-and-earlier-work/).
 
 <details>
 <summary><strong>Engineering stack and credentials</strong></summary>
@@ -71,18 +79,20 @@ My freelance work includes lesson scheduling and personalisation at **Characterd
 
 I play handpan and tongue drums. I built [Timbre](https://github.com/SimplyHarbans/timbre-studio) around a question I’d ask before carrying an instrument across town. **The studio went quiet just after I approved a more expensive room. Am I booked, and will I pay twice?**
 
-[**Run a rehearsal**](https://simplyharbans.github.io/desk/) · [Watch the staff workflow](https://simplyharbans.github.io/desk/staff/) · [Read the field brief](https://simplyharbans.github.io/desk/#field) · [Download the pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
+[**Open the studio workspace**](https://simplyharbans.github.io/workspace/) · [Watch the earlier staff flow](https://simplyharbans.github.io/desk/staff/) · [Read the product brief](https://simplyharbans.github.io/timbre/) · [Download the earlier Python pilot](https://simplyharbans.github.io/Timbre.zip) · [Play the handpan](https://simplyharbans.github.io/#sound)
+
+**Operate a shift.** The new workspace manages several requests through reviewed intake, a server-priced offer, recorded musician approval, booking, invoice reconciliation and sign-off. Its runnable Spring edition uses authenticated sessions, server-owned case history, revision checks and a file-backed SQL database. The public guest edition saves fictional cases in the browser.
 
 **The delivery problem.** The calendar confirms Cedar at NOK 540 while the billing register and invoice still agree on NOK 330. A comparison between those two records passes. I check them against the last offer the musician approved, then carry the same booking ID through recovery and sign-off.
 
-- **[Review the AI decision](https://simplyharbans.github.io/desk/#ai).** I compared two local models on 11 English and Norwegian requests. The larger model correctly drafted five of six clear requests. The tuned rules handled all six. I kept rules as the default and made the [Spring Security and Spring AI 2.1 staff workflow](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake) available to run locally.
-- **[Check a completed case](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/case-review).** Download the decision history from the desk. An independent Python check reconstructs the expected price and verifies recovery, correction and closure.
-- **[Follow Cedar from React to Angular](https://simplyharbans.github.io/studio-workspace/).** React 19 owns the booking view. Angular 21 reconciles the invoice. The microfrontends build independently and either can run on its own.
+- **[Review the AI decision](https://simplyharbans.github.io/desk/#ai).** I compared two local models on 11 English and Norwegian requests. The larger model correctly drafted five of six clear requests. The tuned rules handled all six. Those are results from a small synthetic comparison. The new [Spring Security and Spring AI 2.1 staff workflow](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake) runs locally, with optional AI interpretation and mandatory review before a request enters the workflow.
+- **[Check a completed case](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/workspace-review).** Export the saved case. An independent Python check derives the room price and checks the approval, booking and financial result. Earlier desk exports retain their separate checker.
+- **[Follow Cedar from React to Angular](https://simplyharbans.github.io/studio-workspace/).** React 19 presents the booking and Angular 21 checks its finance snapshot. The microfrontends build independently and either can run on its own. Their snapshot views are read-only.
 - **Recover the original booking.** Python and SQLite commit the receipt with the reservation. [Kotlin](https://github.com/SimplyHarbans/submission-outcomes/tree/main/kotlin-review) checks why three confirmation events represent one booking.
 - **[Would you release this change?](https://simplyharbans.github.io/decision-study/)** Two records can agree on the wrong price. [TypeScript](https://github.com/SimplyHarbans/timbre-invoice-review) compares the rows. [Python](https://github.com/SimplyHarbans/timbre-acceptance) checks the approved terms independently.
 - **[Audit the register with SQL](https://github.com/SimplyHarbans/timbre-studio/blob/main/sql-proof/reconcile.sql).** Join the recorded quote, receipt and invoice. Find an overcharge or a missing row after a retry.
 - **Review a move.** [React](https://github.com/SimplyHarbans/studio-schedule-review) prepares a proposal. [Java](https://github.com/SimplyHarbans/studio-schedule-approvals) checks it against a separate report. A companion Spring Security exercise enforces two-person approval.
-- **Decide when AI should defer to staff.** [Change the penalty for a missed escalation](https://simplyharbans.github.io/#routing-cost) and compare three approaches on 24 synthetic English and Norwegian messages.
+- **Decide when AI should defer to staff.** [Change the penalty for a missed escalation](https://simplyharbans.github.io/engineering/#routing-cost) and compare three approaches on 24 synthetic English and Norwegian messages.
 
 [Browse by technology](https://simplyharbans.github.io/#projects) · [Run eight projects together](https://github.com/SimplyHarbans/timbre-studio/blob/main/verify_portfolio.py)
 
