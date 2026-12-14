@@ -1,12 +1,12 @@
 # Harbans Singh Grewal
 
-I’m a **senior customer-facing technical lead and solutions architect** with 12+ years in software engineering. I own delivery end to end, from the first customer conversation to release. I design the software, lead the team, write code and check the result after launch.
+I’m a **Technical Lead and Solutions Architect** in Oslo. I’ve built enterprise software since 2014. I own delivery end to end, from the first customer conversation to release. I design the software, lead the team, write code and check the result after launch.
 
-I built [Software Delivery Intelligence](https://simplyharbans.github.io/ai-engineering/), an AI system that shows reviewers what the customer asked for, what changed and how we tested it.
+I built [Software Delivery Intelligence](https://simplyharbans.github.io/ai-engineering/), a system that coordinates AI agents to investigate a request, build a change and check that the right software reached the customer. I own the release decision.
 
 At JPMorgan Chase, I redesigned shared software so teams could add products by changing settings. New product setup time fell from **three months to two weeks**.
 
-Oslo, Norway · Open to forward deployed engineering roles
+Open to senior forward deployed engineering and applied AI roles · Available for international travel
 
 [One-minute summary](https://simplyharbans.github.io/#overview) · [Portfolio](https://simplyharbans.github.io/) · [Stack by project](https://simplyharbans.github.io/#stack) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-2d9ce591) · [Writing](https://simplyharbans.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
@@ -56,6 +56,8 @@ First-fit loads 48 containers across four of six shipments. The [optimiser](http
 [All 11 engineering components](https://simplyharbans.github.io/#projects) · [AI experiments](https://simplyharbans.github.io/lab/) · [Browser tests](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/workspace/evidence/guided-browser.cjs) · [CI](https://github.com/SimplyHarbans/simplyharbans.github.io/actions/workflows/portfolio.yml)
 
 ## Writing
+
+[All 13 articles](https://simplyharbans.github.io/blog/) · [What can an onsite assistant see?](https://simplyharbans.github.io/blog/invisible-booking/) · [Measure review time](https://simplyharbans.github.io/blog/review-time/)
 
 - **Releases** · [Independent review](https://simplyharbans.github.io/blog/missing-wheel/) · [Build identity](https://simplyharbans.github.io/blog/printed-ticket/) · [Rollback](https://simplyharbans.github.io/blog/partial-pickup/) · [Regression tests](https://simplyharbans.github.io/blog/one-good-run/)
 - **Data** · [Identity checks](https://simplyharbans.github.io/blog/counts-match/) · [Equipment availability](https://simplyharbans.github.io/blog/availability/) · [Which source can you trust?](https://simplyharbans.github.io/blog/retrieval/)
