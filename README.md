@@ -1,18 +1,26 @@
 # Harbans Singh Grewal
 
-**I built Software Delivery Intelligence, the AI orchestration system I use to deliver Wallenius Wilhelmsen’s equipment management software.**
+**Technical Lead & Solutions Architect · Oslo, Norway · Forward deployed engineering**
 
-Technical Lead and Solutions Architect · Oslo, Norway · 12+ years in engineering · Open to international travel
+I work with planners at Wallenius Wilhelmsen and build the software they use to manage equipment. I built **Software Delivery Intelligence** to take a reported defect through investigation, implementation and independent review. [Follow an arrival time that was one update behind](https://simplyharbans.github.io/ai-engineering/#delivery-case).
 
-[AI engineering](https://simplyharbans.github.io/ai-engineering/) · [Try Port call](https://simplyharbans.github.io/port-call/) · [AI experiments](https://simplyharbans.github.io/lab/) · [Field guide](https://simplyharbans.github.io/field-guide/) · [Full CV](https://simplyharbans.github.io/cv/) · [CV PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-r7)
+[Portfolio](https://simplyharbans.github.io/) · [Enterprise AI](https://simplyharbans.github.io/ai-engineering/) · [Engineering blog](https://simplyharbans.github.io/blog/) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261214-r8)
 
-At JPMorgan Chase I coordinated a six-team upgrade that cut deployment time from **45 to 10 minutes**. Today I work directly with planners to turn business rules into production software.
+## Two systems to try
 
-## Try a planning decision
+| Start here | What to challenge | Follow the implementation |
+| --- | --- | --- |
+| [Timbre Studio](https://simplyharbans.github.io/workspace/#/demo) | Compare English and Norwegian drafts, lose a booking reply and reconcile the bill against the agreement. | [Spring service](https://github.com/SimplyHarbans/studio-schedule-approvals/tree/main/intake) · [React and Angular](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/studio-workspace/source) · [Python acceptance](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/workspace-review) |
+| [Port Call](https://simplyharbans.github.io/port-call/) | Allocate six shipments, change the objective, then withdraw a loading permit. | [Optimiser](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/port-call/dispatch.mjs) · [Exhaustive comparison](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/dispatch.test.mjs) |
+| [AI experiments](https://simplyharbans.github.io/lab/) | Try a stale cache hit, a misleading memo and a position-sensitive judge. | [Evaluation logic](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/lab/model.mjs) · [Release review](https://simplyharbans.github.io/lab/#release) |
 
-A partner wanted bookings wherever a ship stops. What if the ship can only unload? [Port call](https://simplyharbans.github.io/port-call/) puts you in the planner’s seat. Choose an eligible port, review a 12-container allocation and retry after a lost reply. The decision trace shows why the forecast changes just once. This is a synthetic exercise saved in the browser.
+Both demos use synthetic data in your browser. Studio replays recorded model outputs. The authenticated Java application runs separately.
 
-[Run a release review](https://simplyharbans.github.io/lab/#release) to test answer reuse, document authority and recorded model judgments. [Explore 160 engineering concepts](https://simplyharbans.github.io/field-guide/) with practice questions and worked examples.
+## How I verify a change
+
+[Playwright](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/workspace/evidence/guided-browser.cjs) drives a rehearsal through approval, interrupted confirmation, retry and billing. A [separate check](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/scripts/verify_exports.py) takes the actual export, then changes all three billing amounts. The verifier must accept the original and hold the altered case.
+
+[Reproduce the verdicts](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/workspace/evidence/acceptance) · [Inspect CI](https://github.com/SimplyHarbans/simplyharbans.github.io/actions/workflows/portfolio.yml) · [Explore all 11 components](https://simplyharbans.github.io/#projects) · [Read the engineering field guide](https://simplyharbans.github.io/field-guide/)
 
 ## Enterprise delivery
 
@@ -39,12 +47,6 @@ I led the migration from IBM Integration Bus and MQ to Azure Data Factory. I bui
 ### JPMorgan Chase · Senior Full-Stack Engineer
 
 I secured architecture, operations and finance approval for an infrastructure upgrade and coordinated six teams. Deployment time fell from **45 to 10 minutes**. Reusable reference-data services cut new-product onboarding from **three months to two weeks**. Parallel processing cut a **10,000-record workload from eight hours to two**.
-
-## Earlier work · Studio booking and AI evaluation
-
-A fictional studio loses the reply after a musician approves a more expensive room. Timbre follows the original approval through booking recovery and checks the invoice against what the musician agreed to.
-
-The public guest workflow uses synthetic cases stored in the browser. The authenticated, durable Spring workflow with Spring AI is available as runnable source. React and Angular show read-only snapshots. On 11 authored English and Norwegian enquiries, the larger model drafted five of six clear requests and withheld all five unsuitable ones. I retained rules and staff review.
 
 ## Outside engineering
 
