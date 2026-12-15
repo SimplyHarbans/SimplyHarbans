@@ -8,6 +8,8 @@ At JPMorgan Chase, I redesigned shared software so teams could add products by c
 
 Open to senior roles in forward deployed engineering, applied AI and solutions architecture. **Based in Oslo, Norway. Available for short client visits and business trips. No relocation.**
 
+**Demos** · [Studio](https://simplyharbans.github.io/workspace/#/demo) · [Port Call](https://simplyharbans.github.io/port-call/) · [Clearing Desk](https://simplyharbans.github.io/banking/) · **Browser instrument** · [The Arc of Remembering](https://simplyharbans.github.io/#sound)
+
 [One-minute summary](https://simplyharbans.github.io/#overview) · [Portfolio](https://simplyharbans.github.io/) · [Stack by project](https://simplyharbans.github.io/#stack) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-1b0643ac) · [Writing](https://simplyharbans.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Enterprise delivery
@@ -53,6 +55,12 @@ A musician agrees to NOK 540. The confirmation goes missing and both billing rec
 
 First-fit loads 48 containers across four of six shipments. The [optimiser](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/port-call/dispatch.mjs) fills all 50 spaces with three shipments. Withdraw a loading permit or retry a booking after a lost reply. [Tests check 729 assignments per scenario](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/dispatch.test.mjs).
 
+### [Clearing Desk](https://simplyharbans.github.io/banking/) · Banking reconciliation
+
+The statement and ledger both total **NOK 12,480**. Two errors cancel out. One entry is NOK 300 too high and another is NOK 300 too low.
+
+I built this demo with synthetic data, independently of client work. Inspect the exceptions, request a correction and receive the corrected batch. Review the simulated close, export your decision and check it with the [independent Python verifier](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/banking).
+
 [All 11 engineering components](https://simplyharbans.github.io/#projects) · [AI experiments](https://simplyharbans.github.io/lab/) · [Browser tests](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/workspace/evidence/guided-browser.cjs) · [CI](https://github.com/SimplyHarbans/simplyharbans.github.io/actions/workflows/portfolio.yml)
 
 ## Writing
@@ -64,4 +72,4 @@ First-fit loads 48 containers across four of six shipments. The [optimiser](http
 - **AI** · [A passing health check, 16 timeouts](https://simplyharbans.github.io/blog/ready-but-unavailable/) · [What survives a model change?](https://simplyharbans.github.io/blog/model-change/) · [Project handover](https://simplyharbans.github.io/blog/delivery/)
 - **Sound** · [Audio trim and context](https://simplyharbans.github.io/blog/first-note/)
 
-I also play handpan. [The Arc of Remembering](https://simplyharbans.github.io/#sound) is a browser instrument with three original pieces.
+I play handpan. In my three pieces for [The Arc of Remembering](https://simplyharbans.github.io/#sound), one motif opens in D Kurd, pulses in B Celtic minor and resolves in D major.
