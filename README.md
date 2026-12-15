@@ -6,9 +6,9 @@ I architected and built **[Software Delivery Intelligence](https://simplyharbans
 
 My 12+ years in enterprise engineering span logistics, aviation, insurance and banking.
 
-Open to **Senior Forward Deployed Engineer**, applied AI and solutions architecture roles. Available for short client visits and business trips. No relocation.
+Open to **Senior Forward Deployed Engineer**, applied AI and solutions architecture roles. Available for European client visits and business trips. No relocation.
 
-[Portfolio](https://simplyharbans.github.io/) · [One-minute overview](https://simplyharbans.github.io/#overview) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-46141ed5) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+[Portfolio](https://simplyharbans.github.io/) · [One-minute overview](https://simplyharbans.github.io/#overview) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-3cc771f2) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 [Three demos](#three-browser-demos) · [Agent architecture](#how-i-designed-the-agents) · [Engineering blog](https://simplyharbans.github.io/blog/) · [Play The Arc of Remembering](https://simplyharbans.github.io/#sound)
 
