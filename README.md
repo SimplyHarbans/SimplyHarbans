@@ -6,9 +6,9 @@ I built [Software Delivery Intelligence](https://simplyharbans.github.io/ai-engi
 
 At JPMorgan Chase, I redesigned shared software so teams could add products by changing settings. New product setup time fell from **three months to two weeks**.
 
-Open to senior forward deployed engineering and applied AI roles · Available for international travel
+Open to senior roles in forward deployed engineering, applied AI and solutions architecture. **Based in Oslo, Norway. Available for short client visits and business trips. No relocation.**
 
-[One-minute summary](https://simplyharbans.github.io/#overview) · [Portfolio](https://simplyharbans.github.io/) · [Stack by project](https://simplyharbans.github.io/#stack) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-2d9ce591) · [Writing](https://simplyharbans.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
+[One-minute summary](https://simplyharbans.github.io/#overview) · [Portfolio](https://simplyharbans.github.io/) · [Stack by project](https://simplyharbans.github.io/#stack) · [CV](https://simplyharbans.github.io/cv/) · [Two-page PDF](https://simplyharbans.github.io/Harbans-Grewal-CV.pdf?v=20261215-1b0643ac) · [Writing](https://simplyharbans.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/harbans-singh-grewal-19081991/)
 
 ## Enterprise delivery
 
@@ -20,15 +20,15 @@ In [Software Delivery Intelligence](https://simplyharbans.github.io/ai-engineeri
 
 ### [Widerøe / Norwegian](https://simplyharbans.github.io/work/wideroe-norwegian/) · Lead Java Architect
 
-With the Norwegian group team, I delivered the migration of Widerøe users to Norwegian using SAP Customer Data Cloud. I led upgrades from Java 8 to Java 21 and Spring Boot 2 to 3, migrated the database to Aurora Serverless on AWS and built reusable Jenkins CI/CD pipelines and Kotlin tools.
+With the Norwegian group team, I delivered the migration of Widerøe users to Norwegian using SAP Customer Data Cloud. I led upgrades from Java 8 to Java 21 and Spring Boot 2 to 3, migrated the database to Aurora Serverless v2 on AWS and built reusable Jenkins CI/CD pipelines and Kotlin tooling. I introduced Terraform, linked traces to logs with OpenTelemetry and Elastic, and used Playwright for regression testing.
 
 ### [Storebrand / SPP](https://simplyharbans.github.io/work/storebrand-spp/) · Backend Java Lead
 
-I led the move to Azure Data Factory, built a Java relay from IBM MQ to Azure Service Bus and automated certificate management with Key Vault. I wrote a Python tool to migrate Maven packages in dependency order.
+I led the migration from IBM Integration Bus and MQ to Azure Data Factory through production testing. I built a Java service linking IBM MQ to Azure Service Bus and automated certificate management with Key Vault. I also wrote a Python tool to migrate Maven packages to GitHub Packages. [Try the migration exercise](https://simplyharbans.github.io/work/storebrand-spp/#migration-plan) to see how an independent team can keep going after an upload fails.
 
 ### [JPMorgan Chase](https://simplyharbans.github.io/work/jpmorgan-chase/) · Senior Full-Stack Engineer
 
-I coordinated an upgrade across six teams that cut deployment time from 45 to 10 minutes. On a separate workload, parallel processing cut the time for 10,000 records from eight hours to two.
+I secured approval for an infrastructure upgrade and coordinated the migration across six teams. Deployment time fell from 45 to 10 minutes. On a separate workload, parallel processing cut the time for 10,000 records from eight hours to two.
 
 ## Public demos
 
