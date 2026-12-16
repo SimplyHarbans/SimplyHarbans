@@ -20,7 +20,7 @@ A planner can promise one unit. The new forecast also shows one. Compare the act
 
 ## What a green dashboard missed
 
-My agents compared what each system sent with what the next one saved across **13 integration paths**. Updates to existing bookings kept the dashboard busy while new bookings failed. The agents caught the problem before a customer reported it and uncovered gaps in schedules and tracking. I led the response with partner teams and verified that new bookings reached the right voyages.
+My agents compared what each system sent with what the next one saved across **13 integration paths**. Updates to existing bookings made the dashboard look healthy while new bookings were being rejected. The agents caught the problem before a customer reported it and uncovered gaps in schedules and tracking. I led the response with partner teams and verified that new bookings reached the right voyages.
 
 | What I owned | What changed |
 | --- | --- |
@@ -82,7 +82,7 @@ These independent projects use fictional data.
 
 | Demo | What to try | How to check it |
 | --- | --- | --- |
-| [Timbre Studio](https://simplyharbans.github.io/workspace/#/demo) | Recover a lost confirmation. What happens when every exported amount agrees on NOK 330 but the independent tariff says NOK 540? | [Pass and hold](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/workspace/evidence/acceptance) · [Python checker](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/workspace-review) |
+| [Timbre Studio](https://simplyharbans.github.io/workspace/#/demo) | Recover a lost confirmation without booking twice. [Change either amount](https://simplyharbans.github.io/engineering/#microfrontends) to see how two matching records can hide a NOK 210 undercharge. | [Pass and hold](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/workspace/evidence/acceptance) · [Python checker](https://github.com/SimplyHarbans/timbre-acceptance/tree/master/workspace-review) |
 | [Cargo Planner](https://simplyharbans.github.io/port-call/) | Start with four shipments carrying 48 containers. [Prioritise machinery](https://simplyharbans.github.io/port-call/?goal=orders&priority=B2#manifest). The totals stay the same, but [five assignments change](https://simplyharbans.github.io/blog/cargo-priority/). | [Optimiser](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/port-call/dispatch.mjs) · [729 assignments per scenario](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/dispatch.test.mjs) |
 | [Clearing Desk](https://simplyharbans.github.io/banking/) | Find two offsetting NOK 300 errors in a batch that balances at NOK 12,480. | [Verify the decision in Python](https://github.com/SimplyHarbans/simplyharbans.github.io/tree/main/banking) |
 
@@ -96,6 +96,6 @@ After [fixing a CPU packaging issue](https://simplyharbans.github.io/blog/ready-
 
 [All components](https://simplyharbans.github.io/#projects) · [Browser tests](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/workspace/evidence/guided-browser.cjs) · [CI](https://github.com/SimplyHarbans/simplyharbans.github.io/actions/workflows/portfolio.yml) · [AI experiments](https://simplyharbans.github.io/lab/)
 
-The [cross-repository test](https://github.com/SimplyHarbans/timbre-studio/blob/main/verify_portfolio.py) follows one fictional shift through booking, billing and independent review. It checks that three activity records represent one reservation and that a one-øre error blocks the invoice.
+The [cross-repository test](https://github.com/SimplyHarbans/timbre-studio/blob/main/verify_portfolio.py) follows one fictional shift through booking, billing and independent review. It checks that three activity records represent one reservation. A difference of **NOK 0.01** puts the invoice on hold. [Compare the recorded results](https://simplyharbans.github.io/decision-study/?case=invoice) or [inspect the price checks](https://github.com/SimplyHarbans/simplyharbans.github.io/blob/main/invoice-review.test.mjs).
 
 I play handpan. In [The Arc of Remembering](https://simplyharbans.github.io/#sound), one motif moves through D Kurd, B Celtic minor and D major.
